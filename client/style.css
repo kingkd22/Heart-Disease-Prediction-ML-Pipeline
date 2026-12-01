@@ -1,0 +1,28 @@
+    :root { color-scheme: light; --ink: #232923; --paper: #f6f4ed; --line: #bcbcb0; --green: #234b3d; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 "Avenir Next", "Segoe UI", sans-serif; }
+    header { background: var(--green); color: white; border-bottom: 5px solid #c0cb9b; }
+    .masthead, main { width: min(100% - 2rem, 64rem); margin: auto; }
+    .masthead { padding: 2.4rem 0; }
+    h1 { margin: 0; font: 400 clamp(2.2rem, 6vw, 3.7rem)/1.08 Georgia, serif; letter-spacing: -.035em; }
+    header p { margin: .65rem 0 0; color: #e2ebdf; }
+    main { padding: 1.5rem 0 3rem; }
+    .intro, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.2rem; }
+    .intro { justify-content: space-between; margin-bottom: 1.3rem; }
+    .intro p { margin: 0; }
+    a { color: var(--green); text-underline-offset: .25em; }
+    fieldset { margin: 0 0 1.35rem; padding: .7rem 1.2rem 1.2rem; border: 1px solid var(--line); min-inline-size: 0; }
+    legend { font: 1.45rem Georgia, serif; padding: 0 .45rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+    label { display: flex; flex-direction: column; justify-content: space-between; gap: .25rem; font-size: .92rem; font-weight: 600; min-width: 0; }
+    input, select, button { font: inherit; padding: .55rem .7rem; border-radius: .25rem; min-height: 2.75rem; }
+    input, select { width: 100%; background: #fffefa; color: var(--ink); border: 1px solid #818677; font-weight: 400; }
+    button { background: var(--green); color: white; border: 1px solid var(--green); cursor: pointer; padding-inline: 1.25rem; }
+    button:hover { background: #16392d; }
+    :focus-visible { outline: 2px solid #8b4c22; outline-offset: 3px; }
+    .result { margin: 0 0 1.4rem; padding: .8rem 1rem; font-weight: 600; background: #e6eddb; border-left: 4px solid var(--green); }
+    .alert { background: #fae8de; border-color: #8b4c22; }
+    footer { margin-top: 1.55rem; font-size: .9rem; }
+    .text-button, .text-button:hover { background: transparent; color: var(--green); border-color: transparent; padding-inline: .2rem; text-decoration: underline; text-underline-offset: .25em; }
+    button:disabled { cursor: wait; opacity: .65; }
+    .result { margin: 1rem 0 0; }

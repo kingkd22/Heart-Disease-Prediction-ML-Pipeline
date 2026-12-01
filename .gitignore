@@ -1,0 +1,5 @@
+/node_modules/
+/dist/
+/__pycache__/
+/.vercel/
+/heart_disease_env/
